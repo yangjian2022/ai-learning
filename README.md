@@ -2,6 +2,9 @@
 
 > Java 工程师转型 AI 应用的自学记录
 
+🇨🇳 国内访问镜像：[Gitee - ai-learning](https://gitee.com/sky_yangjian/ai-learning)  
+🌍 主仓库：[GitHub - ai-learning](https://github.com/yangjian2022/ai-learning)
+
 ## 三阶段转型路线
 
 | 阶段 | 主题 | 核心节点 |
@@ -17,7 +20,7 @@
 - [x] Token 经济学：短问 vs 3000 字长文 promptTokens 对比（38 vs 1509，放大 40 倍）
 - [x] System Prompt 有/无对照：增量成本 +53 tokens，输出结构更可控
 - [x] 多轮对话上下文记忆：3 轮对话 promptTokens 累加验证
-- [ ] 提交 GitHub/Gitee，Key 用 `${DEEPSEEK_API_KEY}`，不要提交明文
+- [x] 提交 GitHub/Gitee，Key 用 `${DEEPSEEK_API_KEY}`，不要提交明文
 
 ## 项目结构
 

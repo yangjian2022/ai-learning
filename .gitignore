@@ -43,3 +43,6 @@ application-local.yml
 ### 本地实验输出（可选，不想公开就忽略） ###
 week1/long-req.json
 week1/long-article.txt
+
+.DS_Store
+**/.DS_Store
