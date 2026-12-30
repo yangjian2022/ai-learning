@@ -1,0 +1,21 @@
+public class OrderService {
+    public void handle(String userId, String orderId) {
+        Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/db", "root", "123456");
+        Statement st = conn.createStatement();
+        ResultSet rs = st.executeQuery("select * from orders where id = " + orderId);
+        if (rs.next()) {
+            String status = rs.getString("status");
+            if (status.equals("PAID")) {
+                String sql = "update orders set status='SHIPPED' where id=" + orderId;
+                st.executeUpdate(sql);
+                sendMail(userId, "已发货");
+            }
+        }
+        conn.close();
+    }
+
+    private void sendMail(String userId, String msg) {
+        // 假装发邮件
+        System.out.println(userId + msg);
+    }
+}

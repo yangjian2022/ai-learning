@@ -31,3 +31,15 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### 本地敏感配置与日志 ###
+.env
+.env.*
+*.log
+logs/
+application-local.properties
+application-local.yml
+
+### 本地实验输出（可选，不想公开就忽略） ###
+week1/long-req.json
+week1/long-article.txt

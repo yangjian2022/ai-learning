@@ -8,6 +8,7 @@ public class AiLearningApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(AiLearningApplication.class, args);
+        System.out.println("java.version = " + System.getProperty("java.version"));
     }
 
 }

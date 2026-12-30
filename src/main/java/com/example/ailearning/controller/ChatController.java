@@ -21,7 +21,7 @@ public class ChatController {
         this.chatClient = builder.build();
     }
 
-    @GetMapping("/chat")
+    @GetMapping("/chatTest")
     public String chat(@RequestParam(defaultValue = "你好，介绍一下你自己") String message) {
         return chatClient.prompt()
             .user(message)
